@@ -3,351 +3,483 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ecommerce Website</title>
+    <title>ICTC - Modern E-Commerce Store</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-       
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="brand">
+                    <a href="#" class="brand-logo">
+                        <i class="fas fa-store"></i>
+                        <span>ICTC Store</span>
+                    </a>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <button class="search-btn" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="#" class="nav-icon" aria-label="Wishlist">
+                        <i class="fas fa-heart"></i>
+                        <span class="badge">2</span>
+                    </a>
+                    <a href="#" class="nav-icon" aria-label="Shopping Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="badge">3</span>
+                    </a>
+                    <a href="#" class="nav-icon" aria-label="User Profile">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+                
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-    <section id="header">
-        <div class="logo-container">
-            <a href="index.html" id="logo"><img src="https://tse4.mm.bing.net/th?id=OIP.qZU6-A--vkXcfo7sKjnHzAAAAA&pid=Api&P=0&h=180" width="100%" height="50mm" alt="Website Logo"></a>
-        </div>
-        <div class="nav-container">
-            <ul id="navbar">
-                <li><a class="active" href="index.html">Home</a></li>
-                <li><a href="shop.html">Shop</a></li>
-                <li><a href="login.html"><i class="fa fa-user" aria-hidden="true"></i> Profile</a></li>
-                <li><a href="Wishlist.html"><i class="fa fa-heart" aria-hidden="true"></i> Wishlist</a></li>
-                <li><a href="Cart.html"><i class="fa fa-shopping-bag" aria-hidden="true"></i></a></li>
-            </ul>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">New Collection 2024</span>
+                <h1 class="hero-title">
+                    Discover Premium
+                    <span class="text-gradient">Fashion</span>
+                </h1>
+                <p class="hero-description">
+                    Experience the perfect blend of style, comfort, and quality with our carefully curated collection of premium clothing and accessories.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <span>Shop Now</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Video</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>10K+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Premium Products</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Customer Support</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Premium Fashion Collection" />
+                    <div class="floating-card">
+                        <div class="card-content">
+                            <i class="fas fa-star"></i>
+                            <span>4.9/5 Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    
-
-    
-
-    
-    
-    
-    <section id="hero">
-        <div class="hero-content">
-            <h4>Trade-in-offer</h4>
-            <h2>Super Value Deals</h2>
-            <h2>On All Products</h2>
-            <p>Save more with coupons & up to 70% off</p>
-            <button>Shop Now</button>
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Shipping</h3>
+                    <p>Free delivery on orders over $100</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>100% secure payment protection</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo"></i>
+                    </div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer service</p>
+                </div>
+            </div>
         </div>
     </section>
 
-
-    
-
-    <section id="feature" class="section p1">
-        <div class="box">
-            <img src="https://tse3.mm.bing.net/th?id=OIP.-U2Z6VH-00tSOPxdz8jMsgHaF7&pid=Api&P=0&h=180" alt="Free Shipping">
-            <h6>Free Shipping</h6>
-        </div>
-        <div class="box">
-            <img src="https://cdni.iconscout.com/illustration/premium/thumb/online-order-2750347-2294212.png" alt="Online Order">
-            <h6>Online Order</h6>
-        </div>
-        <div class="box">
-            <img src="https://static.vecteezy.com/system/resources/previews/015/441/370/non_2x/saving-money-save-box-and-jar-collection-set-free-png.png" height="120" alt="Save Money">
-            <h6>Save Money</h6>
-        </div>
-        <div class="box">
-            <img src="https://t3.ftcdn.net/jpg/02/95/65/00/360_F_295650090_kEtvXGeZtWWBf28gNUmZkzFWCkiODSOo.jpg" alt="Promotions">
-            <h6>Promotions</h6>
-        </div>
-        <div class="box">
-            <img src="https://tse4.mm.bing.net/th?id=OIP.3Oo6uxgUqpSSVTGKksPChAHaEV&pid=Api&P=0&h=180" alt="Happy Sell">
-            <h6>Happy Sell</h6>
-        </div>
-        <div class="box">
-            <img src="https://tse3.mm.bing.net/th?id=OIP.slhaMpwPPZbK0hmONu9ETwHaHD&pid=Api&P=0&h=180" height="100" alt="24/7 Support">
-            <h6>24/7 Support</h6>
-        </div>
-
-    </section><br><br>
-    
-
-
-
-    <section id="product1"  class="section-p1">
-        <h1>Featured Products</h1>
-        <p>Summer Collection New Morden Design</p>
-        <br><br>
-
-
-    
-        <div class="pro-container">
-            <!-- Product 1 -->
-            <div class="pro" id="product1">
-              <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-              <div class="des">
-                <span>Lacoste</span>
-                <h5>Polo T-shirt</h5>
-                <div class="star">
-                  <div id="rating1" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating1', event)">
-                    <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
-                  </div>
-                  <div id="ratingValue1">Please Select Rating</div>
-                </div>
-                <h4>$40</h4>
-                <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
-              </div>
-              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart" >
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <p>Discover our handpicked selection of premium items</p>
             </div>
-          
-            <!-- Product 2 -->
-            <div class="pro"id="product2">
-              <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-              <div class="des">
-                <span>Lacoste</span>
-                <h5>Polo T-shirt</h5>
-                <div class="star">
-                  <div id="rating2" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating2', event)">
-                    <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                    <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
-                  </div>
-                  <div id="ratingValue2">Please Select Rating</div>
-                </div>
-                <h4>$40</h4>
-                <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
-              </div>
-              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart">
+            
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="shirts">Shirts</button>
+                <button class="filter-btn" data-filter="pants">Pants</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
             </div>
-          
-            <!-- Add more products as needed, ensuring unique IDs for each product's rating -->
-          
-            <div class="pro" id="product3">
-                <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-                <div class="des">
-                  <span>Lacoste</span>
-                  <h5>Polo T-shirt</h5>
-                  <div class="star">
-                    <div id="rating3" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating3', event)">
-                      <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
+            
+            <div class="products-grid">
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Premium Polo Shirt" />
+                        <div class="product-overlay">
+                            <button class="overlay-btn wishlist-btn" aria-label="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="overlay-btn quick-view-btn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <span class="product-badge sale">Sale</span>
                     </div>
-                    <div id="ratingValue3">Please Select Rating</div>
-                  </div>
-                  <h4>$40</h4>
-                  <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
-                </div>
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart">
-              </div>
-
-
-
-              <div class="pro" id="product4">
-                <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-                <div class="des">
-                  <span>Lacoste</span>
-                  <h5>Polo T-shirt</h5>
-                  <div class="star">
-                    <div id="rating4" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating4', event)">
-                      <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(4.8)</span>
+                        </div>
+                        <h3 class="product-title">Premium Polo Shirt</h3>
+                        <p class="product-brand">Lacoste</p>
+                        <div class="product-price">
+                            <span class="current-price">$59.99</span>
+                            <span class="original-price">$79.99</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
                     </div>
-                    <div id="ratingValue4">Please Select Rating</div>
-                  </div>
-                  <h4>$40</h4>
-                  <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
                 </div>
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart">
-              </div>
 
-
-
-
-              <div class="pro" id="product5">
-                <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-                <div class="des">
-                  <span>Lacoste</span>
-                  <h5>Polo T-shirt</h5>
-                  <div class="star">
-                    <div id="rating5" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating5', event)">
-                      <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Cotton T-Shirt" />
+                        <div class="product-overlay">
+                            <button class="overlay-btn wishlist-btn" aria-label="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="overlay-btn quick-view-btn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <span class="product-badge new">New</span>
                     </div>
-                    <div id="ratingValue5">Please Select Rating</div>
-                  </div>
-                  <h4>$40</h4>
-                  <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
-                </div>
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart">
-              </div>
-
-
-
-
-              <div class="pro" id="product6">
-                <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-                <div class="des">
-                  <span>Lacoste</span>
-                  <h5>Polo T-shirt</h5>
-                  <div class="star">
-                    <div id="rating6" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating6', event)">
-                      <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-text">(4.2)</span>
+                        </div>
+                        <h3 class="product-title">Premium Cotton T-Shirt</h3>
+                        <p class="product-brand">Nike</p>
+                        <div class="product-price">
+                            <span class="current-price">$29.99</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
                     </div>
-                    <div id="ratingValue6">Please Select Rating</div>
-                  </div>
-                  <h4>$40</h4>
-                  <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
                 </div>
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart">
-              </div>
 
-
-
-
-              <div class="pro"id="product7">
-                <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-                <div class="des">
-                  <span>Lacoste</span>
-                  <h5>Polo T-shirt</h5>
-                  <div class="star">
-                    <div id="rating7" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating7', event)">
-                      <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
+                <div class="product-card" data-category="pants">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Denim Jeans" />
+                        <div class="product-overlay">
+                            <button class="overlay-btn wishlist-btn" aria-label="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="overlay-btn quick-view-btn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
                     </div>
-                    <div id="ratingValue7">Please Select Rating</div>
-                  </div>
-                  <h4>$40</h4>
-                  <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
-                </div>
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart">
-              </div>
-
-
-
-
-
-              <div class="pro"id="product">
-                <img src="https://www.sportsdirect.com/images/imgzoom/33/33116206_xxl.jpg" height="200vh" width="80%" style="border-radius:20px;">
-                <div class="des">
-                  <span>Lacoste</span>
-                  <h5>Polo T-shirt</h5>
-                  <div class="star">
-                    <div id="rating8" style="font-size:15px; cursor:pointer;" onclick="updateRating('rating8', event)">
-                      <span class="star" data-value="1" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="2" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="3" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="4" style="transform:scale(1.5);">&#9733;</span>
-                      <span class="star" data-value="5" style="transform:scale(1.5);">&#9733;</span>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(4.9)</span>
+                        </div>
+                        <h3 class="product-title">Premium Denim Jeans</h3>
+                        <p class="product-brand">Levi's</p>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
                     </div>
-                    <div id="ratingValue8">Please Select Rating</div>
-                  </div>
-                  <h4>$40</h4>
-                  <button class="add-to-cart-btn" data-product-id="1" data-product-name="Polo T-shirt" data-product-price="40">Add to Cart</button>
                 </div>
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOMTiZfPOZXZFEGFUzj_p8vglaC-ZVNTrlQw&s" alt="Add to Cart" class="cart">
-              </div>
 
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Smart Watch" />
+                        <div class="product-overlay">
+                            <button class="overlay-btn wishlist-btn" aria-label="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="overlay-btn quick-view-btn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <span class="product-badge trending">Trending</span>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-text">(4.6)</span>
+                        </div>
+                        <h3 class="product-title">Smart Fitness Watch</h3>
+                        <p class="product-brand">Apple</p>
+                        <div class="product-price">
+                            <span class="current-price">$299.99</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
 
+                <div class="product-card" data-category="accessories">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Leather Wallet" />
+                        <div class="product-overlay">
+                            <button class="overlay-btn wishlist-btn" aria-label="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="overlay-btn quick-view-btn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(4.7)</span>
+                        </div>
+                        <h3 class="product-title">Leather Wallet</h3>
+                        <p class="product-brand">Coach</p>
+                        <div class="product-price">
+                            <span class="current-price">$149.99</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
 
-
-          </div>
-
-
-          
-          
-          <script>
-            function updateRating(ratingId, event) {
-              const ratingValue = event.target.dataset.value;
-              const stars = document.querySelectorAll(`#${ratingId} .star`);
-              const ratingValueDiv = document.getElementById('ratingValue' + ratingId.charAt(ratingId.length - 1));
-          
-              // Update the selected rating value
-              ratingValueDiv.innerHTML = `You rated: ${ratingValue} stars`;
-          
-              // Update the color of the stars based on the selected rating
-              for (let i = 0; i < 5; i++) {
-                stars[i].style.color = i < ratingValue ? 'gold' : 'gray';
-              }
-            }
-          </script>
-          
-
-     </section>
-    
-
-     <section id="banner" class="section-m1">
-        <h4>Repair Services</h4>
-        <h2>Up to <span>70% Off</span>- All t-shirt & Accessories</h2>
-        <button class="normal">Explore More</button>
+                <div class="product-card" data-category="shirts">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Business Shirt" />
+                        <div class="product-overlay">
+                            <button class="overlay-btn wishlist-btn" aria-label="Add to Wishlist">
+                                <i class="fas fa-heart"></i>
+                            </button>
+                            <button class="overlay-btn quick-view-btn" aria-label="Quick View">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(4.5)</span>
+                        </div>
+                        <h3 class="product-title">Business Dress Shirt</h3>
+                        <p class="product-brand">Hugo Boss</p>
+                        <div class="product-price">
+                            <span class="current-price">$99.99</span>
+                        </div>
+                        <button class="add-to-cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Add to Cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    
-        <!-- Banner Section -->
-        <section id="sm-banner">
-            <div class="banner-box">
-                <h4>Collaboration Collection</h4>
-                <h2>Exclusive Collection</h2>
-                <span>Explore Now</span>
-                <button class="white">Learn More</button>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-badge">About ICTC</span>
+                    <h2>More Than 30 Years of Excellence</h2>
+                    <p class="about-description">
+                        With more than thirty years of manufacturing experience and customers worldwide, we strive to be the most innovative providers of communication products in the telecommunication industry.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Premium Quality Products</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Global Customer Base</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Innovation Focused</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Reliable Solutions</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="About ICTC" />
+                </div>
             </div>
-            <div class="banner-box2">
-                <h4>Lacoste Style</h4>
-                <h2>New Arrivals</h2>
-                <span>Shop Now</span>
-                <button class="white">Explore</button>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to our newsletter for exclusive deals and new arrivals</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">
+                        <span>Subscribe</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
             </div>
-        </section>
-    
-      
-    
-<section id="banner3">
-    <div class="banner-box">
-        <h2>Lacoste Sportswear</h2>
-        <h3>Style and Comfort Combined</h3>
-    </div>
-    <div class="banner-box2">
-        <h2>Lacoste Lifestyle</h2>
-        <h3>Embrace the Elegance</h3>
-    </div>
-    <div class="banner-box3">
-        <h2>Lacoste Classic</h2>
-        <h3>Timeless Fashion</h3>
-    </div>
-</section>
+        </div>
+    </section>
 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <a href="#" class="brand-logo">
+                            <i class="fas fa-store"></i>
+                            <span>ICTC Store</span>
+                        </a>
+                        <p>Your trusted partner for premium fashion and technology products.</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +886-03-4071852</p>
+                        <p><i class="fas fa-envelope"></i> sales@ictc.tw</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 3F-2A, No. 185, Kewang Rd., Longtan Dist., Taoyuan City</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 ICTC Store. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
 
-
-
-
-
-
-     <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
